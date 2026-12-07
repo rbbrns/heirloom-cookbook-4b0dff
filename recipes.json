@@ -1,7 +1,7 @@
 {
   "title": "The Family Heirloom Cookbook",
   "subtitle": "Handwritten cards, treasured clippings & kitchen stories",
-  "generatedAt": "2026-12-07T03:12:08.671Z",
+  "generatedAt": "2026-12-07T03:34:58.754Z",
   "categories": [
     "Appetizers & Sides",
     "Soups",
@@ -61424,6 +61424,7 @@
       "id": "rec_180f9816-5b21-4fee-a95d-9b23aedb10c1",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_591e1b79f5d78067.webp",
       "keepsakeScans": [
         "assets/scan_8139ab9ddcccab42.webp"
       ],
@@ -61916,6 +61917,7 @@
       "id": "rec_2d8b9898-82ef-4f91-85dc-efaadb50a831",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_38af728485c510c9.webp",
       "keepsakeScans": [
         "assets/scan_de21fcb5eb7fe9f0.webp"
       ],
@@ -62146,6 +62148,7 @@
       "id": "rec_f7e205bb-f64d-4ff0-ae55-87928fc1e75f",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_e720e17f211c53d7.webp",
       "keepsakeScans": [
         "assets/scan_add9063f0f13e2fb.webp"
       ],
@@ -62330,6 +62333,7 @@
       "id": "rec_26069baa-e48e-468c-badf-7616e7c62971",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_616917ce4794b455.webp",
       "keepsakeScans": [
         "assets/scan_5a012b8c72869527.webp"
       ],
@@ -62754,6 +62758,7 @@
       "id": "rec_d26ecad1-0d94-42e0-9a4a-acf7a09a1484",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_41953353b55d5b60.webp",
       "keepsakeScans": [
         "assets/scan_38f8955a1e738785.webp"
       ],
@@ -63061,6 +63066,7 @@
       "id": "rec_739ecabb-21f9-472a-a313-90fee3ae9d0b",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_bc9cca1acede8c4d.webp",
       "keepsakeScans": [
         "assets/scan_4d0bd31af88aa6f0.webp"
       ],
@@ -67867,6 +67873,7 @@
       "id": "rec_dc4e235f-d6f5-4579-8edf-990f01def68b",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_65b65fab1e9fce7e.webp",
       "keepsakeScans": [
         "assets/scan_785516ad11a38614.webp"
       ],
@@ -68211,6 +68218,7 @@
       "id": "rec_c97c718a-3753-48cc-9080-b63681f2573c",
       "status": "ready",
       "primaryCategory": "Desserts",
+      "dishPhoto": "assets/dish_a2ac32da0096e354.webp",
       "keepsakeScans": [
         "assets/scan_9064dcdbaddfcc6c.webp"
       ],
@@ -101634,6 +101642,7 @@
       "id": "rec_69129064-302f-48ce-bcec-3d11a2556bdb",
       "status": "ready",
       "primaryCategory": "Breakfast",
+      "dishPhoto": "assets/dish_3bdd3cd6a04ce4ba.webp",
       "keepsakeScans": [
         "assets/scan_228a42bfdfc64892.webp"
       ],
